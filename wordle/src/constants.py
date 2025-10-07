@@ -50,10 +50,15 @@ LETTERS = [
 MIN_NUM_GUESSES = 5
 MIN_LETTERS_TO_ADD = 3
 
-LLM_MODEL: ChatModel = "gpt-4.1"
-OLLAMA_MODEL = "gemma3:latest"
+LLM_MODEL: ChatModel = "llama3"
+#LLM_MODEL: ChatModel = "gemini-pro"
+OLLAMA_MODEL = "llama3:latest"
+#OLLAMA_MODEL = "gemma3:latest"
 MAX_LLM_CONTINUOUS_CALLS = 5
 
-LLM_PLATFORM = "openai"
-LOG_LLM_MESSAGES = False
+LLM_PLATFORM = "ollama"
+#LLM_PLATFORM = "gemini"
+LOG_LLM_MESSAGES = True
 ERROR_MESSAGE_VISIBLE_TIME = 5
+
+
